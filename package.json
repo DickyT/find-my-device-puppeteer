@@ -1,0 +1,28 @@
+{
+  "name": "find-my-device-puppeteer",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/DickyT/find-my-device-puppeteer#readme",
+  "bugs": {
+    "url": "https://github.com/DickyT/find-my-device-puppeteer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DickyT/find-my-device-puppeteer.git"
+  },
+  "license": "WTFPL",
+  "author": "DickyT",
+  "type": "commonjs",
+  "main": "index.ts",
+  "scripts": {
+    "start": "tsx server.ts"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "puppeteer": "^24.32.1",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6"
+  }
+}
